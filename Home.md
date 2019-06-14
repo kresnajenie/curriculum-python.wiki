@@ -752,9 +752,9 @@ Untuk belajar lebih lanjut mengenai list: https://www.w3schools.com/python/pytho
 
     ---
     ```python 
-    with Image(filename=background) as img_background:
+    with Image(filename=image_background) as img_background:
     ```
-    Kode ini membuka gambar dari `background` dan menamakannya sebagai `img_background`. Nama `img_background` dapat diubah sesuai kebutuhan.
+    Kode ini membuka gambar dari `image_background` dan menamakannya sebagai `img_background`. Nama `img_background` dapat diubah sesuai kebutuhan.
 
     ```python 
     display(img_background)
