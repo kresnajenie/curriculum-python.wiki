@@ -338,66 +338,6 @@ __*20.5*__
 Nama: Kresna, Umur: 15, Uang: 20.5
 
 ## Debugging
-## Conditional
-- ### __Logical operator :__
-    - Sama dengan: `a == b`
-    - Tidak sama dengan: `a != b`
-    - Kurang dari: `a < b`
-    - Kurang dari atau sama dengan: `a <= b`
-    - Besar dari: `a > b`
-    - Besar dari atau sama dengan: `a >= b`
-
-    Operator ini biasa digunakan pada `if` dan loop.
-- ### if
-    Pernyataan __*If*__ ditulis dengan menuliskan `if`.
-
-    ```python
-    a = 200
-    b = 300
-
-    if a < b:
-        print('a lebih kecil dari b')
-    ```
-
-    Output:
-    > a lebih kecil dari b
-
-- ### elif
-    __Elif__ digunakan untuk menambahkan kondisi lain yang diperlukan dengan menuliskan `elif`.
-    ```python
-    a = 200
-    b = 300
-    c = 400
-
-    if a < b:
-        print('a lebih kecil dari b')
-    elif b < c:
-        print('b lebih kecil dari c')
-    elif a != c:
-        print('a tidak sama dengan c')
-    ```
-
-    Output:
-    > a lebih kecil dari b  
-    b lebih kecil dari c  
-    a tidak sama dengan c
-- ### else
-    __Else__ digunakan untuk kondisi lain selain kondisi-kondisi sebelumnya yang ditulisakn dengan `else`.
-
-    ```python
-    a = 400
-    b = 300
-
-    if a < b:
-        print('a lebih kecil dari b')
-    elif a == b:
-        print('a sama dengan b')
-    else:
-        print('a lebih besar dari b')
-    ```
-
-    Output:
-    > a lebih besar dari b
 
 ## Collection
 Terdapat empat koleksi data yang ada di dalam bahasa pemrograman __Python__:
