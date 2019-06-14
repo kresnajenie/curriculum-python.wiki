@@ -740,7 +740,7 @@ Untuk belajar lebih lanjut mengenai list: https://www.w3schools.com/python/pytho
     image_background = "./scorebola.jpg"
     filename_output = "./score-output.png"
 
-    with Image(filename=background) as img_background:
+    with Image(filename=image_background) as img_background:
         display(img_background)
         img_background.format = "png"
         img_background.save(filename=filename_output)
