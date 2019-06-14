@@ -303,39 +303,6 @@
 
 - ### Comparison
 - ### Logical
-## Input  
-Input digunakan untuk mendapatkan respon dari pengguna.  
-
-```python
-nama = input('Siapa nama kamu?')
-
-print('Nama: %s' % (nama.capitalize())) 
-# .upper() => huruf besar semua, .lower() => huruf kecil semua
-```
-Output:
-> Siapa nama kamu? '  
-    *__Kresna__*  
-Nama: Kresna
-
-Dengan kode ini akan ditanyakan `Siapa nama kamu?`. Respon yang diketik oleh pengguna, dalam kasus ini yaitu `Kresna`, akan dimasukkan kedalam variable `nama`.  
-  
-Input akan secara otomatis merubah hasil menjadi __*String*__. Untuk variabel bisa tipe __*Integer*__ bisa menggunakan `int()` dan untuk tipe __*Float*__ bisa menggunakan `float()`.
-
-```python
-nama = input('Siapa nama kamu? ')
-umur = int(input('Berapa umurmu? '))
-uang = float(input('Berapa uang yang kamu punya?'))
-
-print('Nama: %s, Umur: %d, Uang: %r' % (nama.capitalize(), umur, uang))
-```
-Output: 
->Siapa nama kamu?  
-__*Kresna*__  
-Berapa umurmu?  
-__*15*__  
-Berapa uang yang kamu punya?  
-__*20.5*__  
-Nama: Kresna, Umur: 15, Uang: 20.5
 
 ## Debugging
 
