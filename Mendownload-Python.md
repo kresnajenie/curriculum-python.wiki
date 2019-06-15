@@ -1,4 +1,4 @@
-# # Mendownload Python
+# Mendownload Python
 ## Windows
 
 #### Langkah-langkah
