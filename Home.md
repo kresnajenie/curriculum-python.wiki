@@ -19,9 +19,10 @@
     - a. String
     - b. Integer
 06. Collection
-    - a. Primitive 
-    - b. Non Primitive
-    - c. Conversion
+    - a. Lists
+    - b. Tuples
+    - c. Sets
+    - d. Dictionary
 07. Operator
     - a. Arithmetic
     - b. Comparisons
