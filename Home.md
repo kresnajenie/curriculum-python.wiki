@@ -42,12 +42,6 @@
 13. Debugging
 14. OOP
     - a. Class
-15. Readability
-16. Functionality
-17. Performance
-18. Security
-19. Accessibility
-20. Framework
-21. Project
-22. Certification
-23. References
+16. Wand
+17. Flask
+18. Forex
