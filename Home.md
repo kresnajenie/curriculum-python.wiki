@@ -25,8 +25,7 @@
     - d. Dictionary
 07. Operator
     - a. Arithmetic
-    - b. Comparisons
-    - c. Logical
+    - b. Logical
 08. Conditional
     - a. if
     - b. elif
