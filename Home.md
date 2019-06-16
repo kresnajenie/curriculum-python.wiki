@@ -22,21 +22,19 @@
     - a. Primitive 
     - b. Non Primitive
     - c. Conversion
-09. Operator
+07. Operator
     - a. Arithmetic
     - b. Comparisons
     - c. Logical
-10. Conditional
+08. Conditional
     - a. if
     - b. elif
     - c. else
-11. Loop
+09. Loop
     - a. while
     - b. for
-12. Function
-13. Debugging
-14. OOP
-    - a. Class
-16. Wand
-17. Flask
+10. Function
+11. Debugging
+12. Wand
+13. Flask
 18. Forex
