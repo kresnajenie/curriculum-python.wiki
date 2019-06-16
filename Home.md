@@ -37,4 +37,7 @@
 11. Debugging
 12. Wand
 13. Flask
-18. Forex
+14. Forex
+15. Certification
+16. References
+
