@@ -5,25 +5,20 @@
     - a. Summary
     - b. Getting started
     - c. Road map
-02. Objectives
-    - a. Know
-    - b. Understand
-    - c. Do
-    - d. Certification
-03. Requirements
+02. Requirements
     - a. Prerequisites
     - b. Tools
-05. Syntax & Grammar
+03. Syntax & Grammar
     - a. Anatomy
     - b. Style guide
     - c. Comment
-06. Variable & Constant
+04. Variable & Constant
     - a. Declare
     - b. Scope
-07. Input
+05. Input
     - a. String
     - b. Integer
-08. Data Types
+06. Collection
     - a. Primitive 
     - b. Non Primitive
     - c. Conversion
